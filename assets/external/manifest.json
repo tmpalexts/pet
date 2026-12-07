@@ -1,0 +1,111 @@
+{
+  "status": "temporarySpeciesPrototypes",
+  "productionReady": false,
+  "note": "These are three separate meshes used to make the development species previews visibly different. They do not satisfy the reviewed shared-topology Blender source, unified rig, or production-art gate. A separate CC0 Gobkit Corgi preview is available as an additional dog silhouette; named coat choices for other species are color previews, not breed-specific geometry.",
+  "models": [
+    {
+      "species": "dog",
+      "file": "dog.glb",
+      "title": "Stylized Low Poly German Shepherd",
+      "author": "DreamNoms",
+      "license": "CC BY 4.0",
+      "source": "https://sketchfab.com/3d-models/stylized-low-poly-german-shepherd-18d8fbe184c5448283762893b6ea9752",
+      "credit": "Stylized Low Poly German Shepherd by DreamNoms, CC BY 4.0, via Sketchfab. Optimized derivative from StoryStage assets; unused zero-weight joint indices normalized for Pet.",
+      "assetMirror": "https://github.com/storystage/backstage-assets/tree/3fb6aceca39da733c38d5c5e2ec7ef142f059de1/models/sketchfab/Quadruped",
+      "assetMirrorCommit": "3fb6aceca39da733c38d5c5e2ec7ef142f059de1",
+      "sourcePath": "models/sketchfab/Quadruped/german-shepherd.glb",
+      "sha256": "3effcce7d201c499ca384fc8366385975ee2b2ed2cd9c30cbf40c648bfe17aed",
+      "triangles": 852,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "jump"
+      ],
+      "validation": {
+        "errors": 0,
+        "warnings": 5
+      }
+    },
+    {
+      "species": "cat",
+      "file": "cat.glb",
+      "title": "Ginger Cat",
+      "author": "Popyca (Vuena)",
+      "license": "CC0-1.0",
+      "source": "https://github.com/Vuena/free-low-poly-animals-cc0",
+      "sourceCommit": "5193189ee05866edf554a73e01536f533e65d24b",
+      "sourcePath": "GLB/animal_cat.glb",
+      "credit": "Ginger Cat by Popyca (Vuena), Free Low-Poly Animals (CC0-1.0).",
+      "sha256": "326acc214d5f700940df3313647464a5a74356c96eb412d4c841de0e8cbb1d6e",
+      "lodTriangles": {
+        "cat_LOD0": 7188,
+        "cat_LOD1": 2452
+      },
+      "clips": [
+        "idle",
+        "idle_alt",
+        "walk",
+        "run",
+        "jump",
+        "eat",
+        "sit",
+        "sleep",
+        "attack",
+        "call",
+        "hit",
+        "death"
+      ],
+      "validation": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "species": "rabbit",
+      "file": "rabbit.glb",
+      "title": "Low poly rabbit",
+      "author": "Tin3D",
+      "license": "CC BY 4.0",
+      "source": "https://sketchfab.com/3d-models/low-poly-rabbit-284412021a4c42879b894271c0bcc634",
+      "credit": "Low poly rabbit by Tin3D, CC BY 4.0, via Sketchfab. Optimized derivative from StoryStage assets; unused zero-weight joint indices normalized for Pet.",
+      "assetMirror": "https://github.com/storystage/backstage-assets/tree/3fb6aceca39da733c38d5c5e2ec7ef142f059de1/models/sketchfab/Quadruped",
+      "assetMirrorCommit": "3fb6aceca39da733c38d5c5e2ec7ef142f059de1",
+      "sourcePath": "models/sketchfab/Quadruped/rabbit.glb",
+      "sha256": "55733f1066db1625486c8d4ebe7b2e9e844a5ceb38e7f82ca02e2aa3cda4bb17",
+      "triangles": 502,
+      "clips": [
+        "idle",
+        "run"
+      ],
+      "validation": {
+        "errors": 0,
+        "warnings": 1
+      }
+    },
+    {
+      "species": "dog",
+      "variant": "corgi",
+      "file": "corgi.glb",
+      "title": "Corgi",
+      "author": "Gobkit / Alsomind Tech Co., Ltd.",
+      "license": "CC0-1.0",
+      "source": "https://github.com/Ariescar/gobkit-free-assets",
+      "sourceCommit": "0d654ab3306515b1b63621a5c6548554034482dc",
+      "sourcePath": "animal/Corgi.glb",
+      "credit": "Corgi by Gobkit / Alsomind Tech Co., Ltd., CC0 1.0.",
+      "sha256": "95cd2c4d53d70ee9dd2e1329dcb6de7d4a725301d504a4f2f00ecb34dc1a0851",
+      "triangles": 508,
+      "clips": [
+        "clip"
+      ],
+      "validation": {
+        "errors": 0,
+        "warnings": 3
+      },
+      "rigged": true,
+      "morphTargets": false
+    }
+  ],
+  "attributionLicenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+}

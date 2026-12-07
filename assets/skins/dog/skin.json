@@ -1,0 +1,11 @@
+{
+  "id": "dog",
+  "displayName": "Cane",
+  "version": "1.0.0",
+  "morphs": { "snout_length": 1.0, "snout_width": 0.92, "ear_length": 0.38, "ear_width": 0.72, "ear_droop": 0.82, "tail_length": 0.82, "tail_puff": 0.08, "cheek_puff": 0.08, "body_bulk": 0.95 },
+  "boneOffsets": { "Jaw": [0.0, 0.0, 0.05] },
+  "anchorDrivers": {},
+  "scale": 1.0,
+  "audioProfile": { "basePitch": 220, "pitchRange": [180, 320], "formantShift": 1.0, "noiseAmount": 0.3, "attack": 0.02, "release": 0.15, "timbre": "bark" },
+  "textures": { "albedo": "albedo.ktx2", "normal": "normal.ktx2", "orm": "orm.ktx2" }
+}

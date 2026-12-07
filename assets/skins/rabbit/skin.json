@@ -1,0 +1,11 @@
+{
+  "id": "rabbit",
+  "displayName": "Coniglio",
+  "version": "1.0.0",
+  "morphs": { "snout_length": 0.05, "snout_width": 0.34, "ear_length": 1.0, "ear_width": 0.28, "ear_droop": 0.14, "tail_length": 0.08, "tail_puff": 1.0, "cheek_puff": 0.9, "body_bulk": 1.0 },
+  "boneOffsets": { "Jaw": [0.0, 0.0, 0.01] },
+  "anchorDrivers": {},
+  "scale": 0.9,
+  "audioProfile": { "basePitch": 365, "pitchRange": [280, 560], "formantShift": 1.45, "noiseAmount": 0.18, "attack": 0.008, "release": 0.12, "timbre": "chirp" },
+  "textures": { "albedo": "albedo.ktx2", "normal": "normal.ktx2", "orm": "orm.ktx2" }
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f2eee6" />
+    <meta name="description" content="Un compagno virtuale che vive nel tuo browser." />
+    <title>Pet — un piccolo compagno</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar"><a class="brand" href="#" aria-label="Pet, inizio">pet<span>•</span></a><div class="top-meta"><span class="offline-dot" aria-hidden="true"></span><span id="status" aria-live="polite">Vivo, qui con te</span></div></header>
+      <section class="stage" aria-label="Il tuo pet virtuale">
+        <div class="stage-copy"><p class="eyebrow">IL TUO PICCOLO COMPAGNO</p><h1 id="pet-title">Un amico, al tuo ritmo.</h1><p id="pet-subtitle">Ogni tanto si muove, ti guarda e aspetta una carezza.</p></div>
+        <canvas id="pet-canvas" aria-label="Modello 3D del tuo pet"></canvas>
+        <span class="placeholder-note" id="asset-note">Modello temporaneo — asset artistico in preparazione</span>
+        <a class="asset-credit" id="asset-credit" href="https://sketchfab.com/3d-models/stylized-low-poly-german-shepherd-18d8fbe184c5448283762893b6ea9752" target="_blank" rel="noopener noreferrer">Pastore Tedesco di DreamNoms · CC BY 4.0 · Sketchfab</a>
+        <div class="interaction-hint" aria-hidden="true">Tocca il tuo pet per salutarlo</div>
+      </section>
+      <section class="controls" aria-label="Controlli pet">
+        <div class="skin-picker"><p class="eyebrow">SCEGLI CHI TI FA COMPAGNIA</p><div class="skin-options" role="group" aria-label="Specie del pet">
+          <button class="skin-button active" data-skin="dog" aria-pressed="true"><span aria-hidden="true">🐕</span><span>Cane</span></button>
+          <button class="skin-button" data-skin="cat" aria-pressed="false"><span aria-hidden="true">🐈</span><span>Gatto</span></button>
+          <button class="skin-button" data-skin="rabbit" aria-pressed="false"><span aria-hidden="true">🐇</span><span>Coniglio</span></button>
+        </div><div id="look-options" class="look-options" role="group" aria-label="Razza o mantello"></div><p class="look-note">Alcune scelte sono tinte alternative del prototipo: non cambiano la geometria della razza.</p></div>
+        <div class="actions"><button id="pet-me" class="primary-button">Una carezza</button><button id="play-button" class="secondary-button">Giochiamo</button><button id="sound-button" class="icon-button" aria-label="Attiva o disattiva i suoni" aria-pressed="false">♫</button></div>
+      </section>
+      <section class="wellbeing" aria-label="Come sta il tuo pet"><div class="wellbeing-title"><div><p class="eyebrow">IL SUO PICCOLO MONDO</p><h2>Come si sente</h2></div><button id="reset-memory" class="text-button">Cancella i ricordi</button></div><div class="meters"><label>Affetto <progress id="affection" max="1" value="0.55"></progress></label><label>Energia <progress id="energy" max="1" value="0.78"></progress></label><label>Felicità <progress id="happiness" max="1" value="0.68"></progress></label><label>Fame <progress id="hunger" max="1" value="0.18"></progress></label></div><div class="quick-menu" aria-label="Azioni offline"><span>Piccoli gesti, sempre offline</span><button id="feed-button" class="secondary-button">Dagli uno snack</button><button id="nap-button" class="secondary-button">Un pisolino</button><button id="tip-button" class="text-button">Un momento di benessere</button></div><p id="care-status" aria-live="polite"></p><label class="profile-name">Come ti chiami? <input id="profile-name" type="text" maxlength="24" placeholder="Il tuo nome" autocomplete="given-name" /></label></section>
+      <section class="ai-panel" aria-label="AI facoltativa"><label class="ai-toggle"><input type="checkbox" id="ai-enabled" /><span>Compagno AI facoltativo</span></label><p>L’AI è opzionale: senza proxy il pet continua a vivere offline. Un provider esterno può ricevere i messaggi solo se lo attivi e lo configuri.</p><form id="chat-form"><label class="sr-only" for="chat-input">Scrivi un messaggio</label><input id="chat-input" type="text" maxlength="500" placeholder="Scrivi qualcosa al tuo pet…" autocomplete="off" /><button type="submit">Invia</button></form><p id="chat-status" aria-live="polite"></p></section>
+      <footer><span>La sua memoria resta in questo browser.</span><span>Un progetto in costruzione, con cura.</span></footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

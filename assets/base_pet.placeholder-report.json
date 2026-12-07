@@ -1,0 +1,54 @@
+{
+  "boneCount": 34,
+  "format": "glTF 2.0 binary",
+  "limitations": [
+    "Generated procedural stand-in, not hand modeled.",
+    "Ellipsoid pieces intersect and are not a unified sculpted surface.",
+    "No production PBR texture maps, animation clips, or compression extensions.",
+    "Must be replaced after human review before release."
+  ],
+  "lods": {
+    "LOD0": {
+      "quadFaceRatio": 0.8666666666666667,
+      "quadFacesBeforeTriangulation": 5824,
+      "triangleFacesBeforeTriangulation": 896,
+      "triangles": 12544
+    },
+    "LOD1": {
+      "quadFaceRatio": 0.8181818181818182,
+      "quadFacesBeforeTriangulation": 2520,
+      "triangleFacesBeforeTriangulation": 560,
+      "triangles": 5600
+    },
+    "LOD2": {
+      "quadFaceRatio": 0.6666666666666666,
+      "quadFacesBeforeTriangulation": 672,
+      "triangleFacesBeforeTriangulation": 336,
+      "triangles": 1680
+    }
+  },
+  "meshObjects": 3,
+  "morphTargets": [
+    "snout_length",
+    "snout_width",
+    "ear_length",
+    "ear_width",
+    "ear_droop",
+    "tail_length",
+    "tail_puff",
+    "cheek_puff",
+    "body_bulk",
+    "blink_L",
+    "blink_R",
+    "mouth_open",
+    "brows_happy",
+    "brows_sad",
+    "nose_twitch",
+    "whisker_twitch"
+  ],
+  "ok": true,
+  "outputBytes": 2800968,
+  "placeholder": true,
+  "releaseReady": false,
+  "source": "tools/build_placeholder_glb.py"
+}
