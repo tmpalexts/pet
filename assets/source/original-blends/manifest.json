@@ -1,0 +1,47 @@
+{
+  "sourceRepository": "https://github.com/tmpalexts/penny",
+  "sourceCommit": "4e1e9ef3a60a379fde3a5fe9b421c4d2d95fa7ce",
+  "sourceLicense": "MIT",
+  "uploadedArchive": "penny-friends-3d-blend.zip",
+  "archiveHandling": "Each zip entry was gzip-compressed despite its .blend filename; gzip was removed and Blender payload bytes preserved unchanged.",
+  "runtimeReady": false,
+  "runtimeNote": "The browser consumes GLB. An Assimp trial dropped skinning and textures; use a Blender-based export and visual review before runtime integration.",
+  "characters": [
+    {
+      "name": "Penny",
+      "file": "penny.blend",
+      "blenderVersion": "2.79",
+      "sha256": "c4205708fa83b190fc079fe551e7b268152485fcbe5ffa9fa19dbe5b0240e439",
+      "bytes": 1115808,
+      "vertices": 3068,
+      "polygons": 2848,
+      "bones": 3,
+      "shapeKeys": 0,
+      "animationActions": 0
+    },
+    {
+      "name": "Nina",
+      "file": "nina.blend",
+      "blenderVersion": "2.79",
+      "sha256": "8fad1477be19f0840c9eb2c300e5da14050dc4f5d39d5bbbed54e21f248689b4",
+      "bytes": 3823384,
+      "vertices": 13051,
+      "polygons": 12680,
+      "bones": 3,
+      "shapeKeys": 0,
+      "animationActions": 0
+    },
+    {
+      "name": "Buddy",
+      "file": "buddy.blend",
+      "blenderVersion": "2.79",
+      "sha256": "7b74ba444c20ef9f594efa01ac2082178b98f8b7398ac6b2fef6f5ec26740573",
+      "bytes": 4259356,
+      "vertices": 15548,
+      "polygons": 15116,
+      "bones": 3,
+      "shapeKeys": 0,
+      "animationActions": 0
+    }
+  ]
+}

@@ -17,10 +17,14 @@ website works without the AI proxy.
 
 ## Asset status
 
-`assets/source/base_pet.blend` has not yet been supplied. The live species picker
-now loads bundled, attributed GLB previews from `assets/external/`: the dog,
-cat and rabbit silhouettes, plus a distinct CC0 Corgi model. The picker offers
-additional coat-color looks and offline quick actions (snack, nap, wellbeing
+The shared production `assets/source/base_pet.blend` is still not supplied. The
+project owner has now provided separate Blender 2.79 sources for Penny, Nina
+and Buddy under `assets/source/original-blends/`; these are preserved unchanged,
+but need a Blender-based GLB export before they can be loaded by the web app.
+The live species picker currently loads bundled, attributed GLB previews from
+`assets/external/`: the dog, cat and rabbit silhouettes, plus a distinct CC0
+Corgi model. The picker offers additional coat-color looks and offline quick
+actions (snack, nap, wellbeing
 tips), a persistent local profile name, saved needs and circadian behavior. These
 features bring selected ideas from the original Penny & Friends project into
 this web prototype; the coat presets are not new breed geometry. The meshes are

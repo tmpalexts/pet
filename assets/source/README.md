@@ -1,11 +1,11 @@
-# Required human-authored Blender source
+# Blender source assets
 
-`base_pet.blend` is intentionally not synthesized by the build script. It must be
-modeled and approved by a human before release. `tools/create_placeholder_pet.py`
-can create a separate temporary `placeholder_pet.blend` for development only; it
-is expressly not a substitute for the reviewed source. The source should contain the
-single shared mesh, UVs, armature using the names in `docs/ARCHITECTURE.md`,
-required shape keys, and helper pivots `Offset_Jaw`, `Offset_Nose`,
-`Offset_Ear_L`, `Offset_Ear_R`, `Offset_Tail01`. Keep this README until the
-reviewed source is supplied; the current application figure is a runtime-only
-placeholder.
+## Original character files supplied by the user
+
+`original-blends/` contains the original editable Blender 2.79 files for Penny, Nina and Buddy. Their checksums, mesh/rig inventory and conversion status are recorded in [`original-blends/README.md`](original-blends/README.md) and [`original-blends/manifest.json`](original-blends/manifest.json). They are preserved unchanged. The models are separate meshes with three-bone rigs; they do not contain shape keys or animation actions, and are not the reviewed shared-topology production mesh.
+
+The browser demo currently loads GLB files, not `.blend` files. A test conversion with Assimp lost textures and skinning, so it was rejected. Do not use that lossy output. A Blender-based GLB export plus visual review is required before wiring these sources into the runtime.
+
+## Production gate
+
+`base_pet.blend` remains the required reviewed source for the shared production mesh, rig and shape keys. The user-provided models are valid character-specific sources, but they do not satisfy that common-mesh acceptance gate.
