@@ -1,0 +1,18 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Log e file temporanei
+*.log
+*.tmp
