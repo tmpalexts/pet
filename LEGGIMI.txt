@@ -1,0 +1,16 @@
+NINA E BUDDY — PROGETTO SPERIMENTALE
+
+Contiene la demo web, i modelli Blender di lavoro e gli originali forniti per il progetto. Nessun file in questa cartella è un risultato 3D professionale validato.
+
+AVVIO DEMO
+Da terminale: python -m http.server 8000 --directory demo
+Aprire http://localhost:8000/ in un browser con WebGL. La demo usa librerie incluse in demo/vendor; non richiede CDN.
+
+STRUTTURA
+- demo/ contiene pagina, librerie e modelli 3D della demo.
+- lavoro/ contiene gli script di costruzione sperimentali e le versioni Blender generate.
+- originali/ contiene Nina.blend, Nina.glb, Buddy.zip, nina-3d-export.zip e i riferimenti immagine/video ricevuti.
+
+LIMITAZIONI
+Buddy: rig a 36 ossa di cui 5 facciali sperimentali, non è un rig facciale completo. Le azioni da Nina sono un trasferimento dal vivo delle rotazioni, non clip salvate nel GLB; mancano traslazioni, mimica, foot locking e revisione anatomica. Le zampe sono vincolate al piano avanti/indietro nella posa di riposo; non è garantita una camminata corretta. Nina: bocca interna e lingua nascoste per evitare distacchi, non riparate.
+Gli script di lavoro sono storici e usano percorsi assoluti /home/user: occorre adattarli prima di rieseguirli. I file GLB e Blender sono copie di lavoro. Verificare diritti dei riferimenti e licenze delle librerie prima della distribuzione. NON pubblicare materiali privati senza autorizzazione.
