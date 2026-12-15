@@ -40,3 +40,9 @@ Nella demo puoi:
 
 - Verificare i diritti dei riferimenti e le licenze delle librerie prima di qualsiasi distribuzione.
 - **Non pubblicare materiali privati senza autorizzazione.**
+
+## Licenza
+
+Questo progetto è rilasciato con **licenza open source MIT** (vedi file [`LICENSE`](LICENSE)): puoi usarlo, copiarlo, modificarlo e distribuirlo liberamente, anche commercialmente, mantenendo il copyright e questa nota di licenza.
+
+Le librerie di terze parti incluse in `demo/vendor/` (Three.js e addons) restano soggette alle rispettive licenze open source.
